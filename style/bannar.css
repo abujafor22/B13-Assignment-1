@@ -1,0 +1,81 @@
+.bannar{
+    background-image: url(/assets/hero-bg.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.bannar-parent{
+    height:674px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+.early-access-btn button{
+    max-width: 229px;
+    height: 35px;
+    padding: 8px 12px 8px 35px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 1000px;
+    color: #30B868;
+    background-color: rgba(255, 255, 255, 1);
+}
+.bannar-tittle span{
+    color: rgba(255, 255, 255, 1);
+}
+.bannar-tittle h1{
+    color: #30B868;
+    font-size: 72px;
+}
+.bannar-pra{
+    max-width: 50%;
+}
+.bannar-pra p{
+    color: rgba(255, 255, 255, 1);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: center;
+}
+.bannar-btn button{
+    max-width: 251px;
+    height: 52px;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 16px 16px 16px 45px;
+    background-color: #30B868;
+    color: rgba(255, 255, 255, 1);
+    margin-right: 20px;
+    border-radius: 4px;
+}
+.bannar-btn .btn-1{
+     max-width: 251px;
+    height: 52px;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 16px 16px 16px 45px;
+    color: rgba(255, 255, 255, 1);
+    border-radius: 4px;
+}
+.bannar-btn .btn-1:hover{
+    background-color: transparent;
+    border: 1px solid white;
+    transition: 1s;
+}
+.bannar-btn .btn-2{
+    background-color: transparent;
+    max-width: 251px;
+    height: 52px;
+    font-size: 16px;
+    font-weight: 600;
+    border: 1px solid white;
+    padding: 16px 16px 16px 45px;
+    color: rgba(255, 255, 255, 1);
+}
+.bannar-btn .btn-2:hover{
+    background-color: #30B868;
+    border: none;
+    transition: 1s;
+}
