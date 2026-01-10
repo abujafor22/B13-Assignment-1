@@ -1,0 +1,31 @@
+footer{
+    background-color: rgba(0, 25, 49, 1);
+}
+.footer-parent{
+    height: 348px;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items: center;
+    color: rgb(255, 255, 255);
+}
+.footer-parent .footer-logo img{
+    max-width: 139px;
+    height: 60px;
+}
+.footer-social{
+    gap: 16px;
+}
+.footer-social{
+}
+.footer-social i{
+    background-color: rgb(255, 255, 255);
+    border-radius: 50%;
+    color: black;
+    margin-right: 10px;
+}
+.footer-bottom{
+    text-align: center; 
+    color:  rgb(255, 255, 255);
+    padding: 16px;
+}
