@@ -1,0 +1,36 @@
+.ready-parent{
+    background-color: rgba(247, 246, 242, 1);
+    height: 385px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+.ready-parent h1{
+    font-size: 40px;
+    font-weight: 700;
+}
+.ready-parent p{
+    font-size: 16px;
+    font-weight: 400;
+    color:  rgba(98, 115, 130, 1);
+}
+.ready-parent button{
+    max-width: 251px;
+    height: 52px;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 16px 16px 16px 45px;
+    background-color: #30B868;
+    color: rgba(255, 255, 255, 1);
+    margin-right: 20px;
+    border-radius: 4px;
+    border: none;
+}
+.ready-parent button:hover{
+    background-color: transparent;
+    color: rgb(0, 0, 0);
+    border: 1px solid black;
+    transition: 1s;
+}
